@@ -1,6 +1,6 @@
 cask "hydra-torrent" do
-  version "1.6.2"
-  sha256 "695e7d51d37e0f82302d79bc5ca23741b27363b630c481567698833b8ff88883"
+  version "1.6.3"
+  sha256 "6fa0b82715ff28ffa0b42a7c482d3b074ed8aaeccf8f8caad8085e84adfa4a78"
 
   url "https://github.com/DelCtrlAlt33/hydra-torrent/releases/download/v#{version}/HydraTorrent-mac.dmg"
   name "Hydra Torrent"
